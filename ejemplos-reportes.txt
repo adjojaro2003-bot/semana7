@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Hueco de gran tamaño en una vía principal que dificulta el tránsito de vehículos"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Seguridad",
+  "descripcion": "Falta de iluminación en un parque comunitario durante las horas de la noche"
+}
